@@ -26,6 +26,6 @@ The software license excludes the manuscript, data, benchmark records, third-par
 
 ## Versions and maintenance
 
-The published website and notebook are versioned together in [Git history](https://github.com/zy2525/forecast-lab/commits/main/). Record the commit when reporting a run. For a stable copy, save the notebook and the matching software and third-party notices. The notebook verifies the benchmark routines it retrieves against recorded hashes.
+The published website and notebook are versioned together in [Git history](https://github.com/zy2525/forecast-lab/commits/main/). Record the commit when reporting a run. For a stable copy, save the notebook and the matching software and third-party notices. The notebook bundles the 18 benchmark files needed by the demo and verifies them against recorded hashes. Execution is independent of the review mirror. Package installation and pretrained model downloads still require internet access.
 
 The maintenance plan is to keep the demo URL stable, check the two examples after dependency changes and update the notebook and website together. When reporting a problem to the authors, include the version, task, data shape and a redacted error message. Do not attach private observations.

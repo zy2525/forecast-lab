@@ -4,7 +4,7 @@ The [MIT License](LICENSE) covers the original software and software documentati
 
 ## Demo software and external code
 
-The browser and notebook implement the forecasting workflow. When a method needs external benchmark routines, Colab retrieves selected files from the [benchmark repository](https://anonymous.4open.science/r/TimeSeriesForecasting-8ECE/) and verifies their hashes. These include code from [TFB](https://github.com/decisionintelligence/TFB) and [Time-Series-Library](https://github.com/thuml/Time-Series-Library). The MIT notices below preserve those upstream attributions. The source repository lists additional components, including files outside the demo's download list.
+The notebook bundles five univariate and thirteen multivariate Python files from the [benchmark repository](https://anonymous.4open.science/r/TimeSeriesForecasting-8ECE/) and verifies their hashes before use. These include implementations from [TFB](https://github.com/decisionintelligence/TFB) and [Time-Series-Library](https://github.com/thuml/Time-Series-Library). See the upstream MIT notices below. For the panel attention layer, see also [Informer2020](https://github.com/zhouhaoyi/Informer2020) and the [Apache License 2.0](LICENSES/Apache-2.0.txt). The N-BEATS loss utility in the full benchmark is outside the notebook's file list.
 
 ## Sample data
 
